@@ -1,0 +1,1 @@
+Build a make.fun entry for competition news-image-20261128. You are the BUILDER — build only, stop at green kit check + HANDOFF.md, do NOT submit (the parent finishes and submits).
